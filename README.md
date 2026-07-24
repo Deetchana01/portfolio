@@ -1,5 +1,5 @@
 # Ex01 Portfolio
-## Date:
+## Date: 24/07/2026
 
 ## AIM
 To create a Portfolio using HTML and CSS.
@@ -50,6 +50,7 @@ Upload to GitHub Pages for free hosting.
 ## PROGRAM
 index.html
 
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -180,9 +181,11 @@ index.html
 
 </body>
 </html>
+```
 
 style.css
 
+```
 *{
 margin:0;
 padding:0;
@@ -246,6 +249,7 @@ background:#333;
 color:white;
 margin-top:30px;
 }
+```
 
 ## OUTPUT
 
