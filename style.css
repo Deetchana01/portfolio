@@ -1,0 +1,63 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:serif;
+}
+
+body{
+background:#f2f2f2;
+}
+
+header{
+background:#f3045f;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+header img{
+width:180px;
+height:180px;
+border-radius:50%;
+border:5px solid white;
+margin-bottom:20px;
+object-fit:cover;
+}
+
+section{
+background:white;
+margin:25px;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+h2{
+margin-bottom:15px;
+color:#f3045f;
+}
+
+.skills span{
+display:inline-block;
+background:#f3045f;
+color:white;
+padding:10px 20px;
+margin:8px;
+border-radius:25px;
+}
+
+.card{
+background:#f8f8f8;
+padding:20px;
+margin-top:15px;
+border-left:6px solid #f3045f;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#333;
+color:white;
+margin-top:30px;
+}
